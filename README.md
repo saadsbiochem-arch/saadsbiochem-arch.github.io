@@ -1,0 +1,7 @@
+Sentrivo Digital is a modern, professional, and AI-powered digital marketing agency website designed to help businesses establish a strong online presence, attract potential customers, and achieve sustainable digital growth. The website showcases a range of digital solutions, including AI-powered digital marketing, website design and development, search engine optimization (SEO), YouTube SEO, social media marketing, content strategy, branding, and online business growth services.
+
+Built with modern web technologies, including HTML5, CSS3, and JavaScript, Sentrivo Digital focuses on delivering a clean, responsive, user-friendly, and visually appealing experience across desktop, tablet, and mobile devices. It features professionally designed sections for Home, About Us, Services, Portfolio, and Contact, allowing visitors to explore the agency's capabilities, review sample projects, understand available services, and connect with the business.
+
+The project aims to combine creativity, artificial intelligence, digital marketing strategies, and modern web design to provide effective online solutions for startups, entrepreneurs, small businesses, and growing companies. Its blue and green branding theme represents innovation, trust, professionalism, creativity, and business growth.
+
+Sentrivo Digital is an evolving digital agency website project focused on building practical digital solutions, improving online visibility, strengthening brand identity, and helping businesses succeed in an increasingly competitive digital world.
