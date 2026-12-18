@@ -509,13 +509,18 @@
     color: #34D399;
 }.footer-about p,
 .footer-contact p {
-    color: #CBD5E1;
     font-size: 14px;
+}.footer-about p {
+    color: #CBD5E1;
 }.footer-links h3,
 .footer-contact h3 {
-    color: #34D399;
     font-size: 17px;
     margin-bottom: 20px;
+}.footer-links h3 {
+    color: #34D399;
+}.footer-contact h3,
+.footer-contact p {
+    color: #FFFFFF;
 }.footer-links a {
     display: block;
     color: #CBD5E1;
@@ -1350,7 +1355,6 @@
     font-size: 22px;
     margin-bottom: 18px;
 }.contact-information > p {
-    color: #CBD5E1;
     font-size: 14px;
     line-height: 1.9;
     margin-bottom: 30px;
@@ -1371,18 +1375,17 @@
 }.contact-detail strong {
     font-size: 14px;
 }.contact-detail p {
-    color: #CBD5E1;
     font-size: 13px;
     margin-top: 5px;
-}.contact-information h2 {
-    color: #FFFFFF;
+}.contact-information h2,
+.contact-information h3,
+.contact-information p,
+.contact-information strong {
+    color: inherit;
 }.contact-information a,
 .footer-contact a {
     color: inherit;
     overflow-wrap: anywhere;
-}.contact-information a[href^="mailto:"],
-.footer-contact a[href^="mailto:"] {
-    color: #6EE7B7;
 }.contact-detail > span {
     flex-shrink: 0;
 }.service-card[id] {
