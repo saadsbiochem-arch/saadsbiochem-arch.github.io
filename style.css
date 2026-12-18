@@ -1380,6 +1380,9 @@
 .footer-contact a {
     color: inherit;
     overflow-wrap: anywhere;
+}.contact-information a[href^="mailto:"],
+.footer-contact a[href^="mailto:"] {
+    color: #6EE7B7;
 }.contact-detail > span {
     flex-shrink: 0;
 }.service-card[id] {
