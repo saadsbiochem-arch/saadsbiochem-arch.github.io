@@ -709,6 +709,35 @@ p {
     margin-top: 15px;
 }
 
+.inquiry-form .button:disabled {
+    opacity: 0.72;
+    cursor: wait;
+}
+
+.inquiry-status:not(:empty) {
+    margin-top: 16px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background: var(--paper);
+}
+
+.inquiry-status[data-state="success"] {
+    background: var(--mint);
+    color: var(--green);
+    font-weight: 700;
+}
+
+.inquiry-status[data-state="error"] {
+    background: #f9eee7;
+    color: #803824;
+}
+
+.inquiry-fallback {
+    margin-top: 10px;
+    color: var(--green);
+    font-weight: 700;
+}
+
 /* Footer */
 
 .site-footer {

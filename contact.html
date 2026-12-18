@@ -4,7 +4,7 @@
         <meta charset="utf-8"/>
         <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
         <title>Contact Sentrivo Digital | Discuss Your Project</title>
-        <link href="style.css?v=studio" rel="stylesheet"/>
+        <link href="style.css?v=contact-feedback" rel="stylesheet"/>
         <meta content="Contact Sentrivo Digital to discuss your website, YouTube SEO, AI video or social media marketing project in Pakistan or worldwide." name="description"/>
         <meta content="index, follow" name="robots"/>
         <meta content="Sentrivo Digital" name="author"/>
@@ -16,6 +16,7 @@
         <link href="https://saadsbiochem-arch.github.io/contact.html" rel="canonical"/>
         <link href="favicon.svg" rel="icon" type="image/svg+xml"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ContactPage", "name": "Contact Sentrivo Digital | Discuss Your Project", "url": "https://saadsbiochem-arch.github.io/contact.html", "description": "Contact Sentrivo Digital to discuss your website, YouTube SEO, AI video or social media marketing project in Pakistan or worldwide.", "publisher": {"@id": "https://saadsbiochem-arch.github.io/#organization"}}</script>
+        <script src="contact.js" defer></script>
     </head>
     <body>
         <a class="skip-link" href="#main-content">Skip to content</a>
@@ -73,7 +74,7 @@
                         </div>
                         <div class="contact-form-area" id="inquiry">
                             <h2>Send Us a Message</h2>
-                            <form action="https://formsubmit.co/Saadsbiochem@gmail.com" method="post">
+                            <form class="inquiry-form" action="https://formsubmit.co/saadsbiochem@gmail.com" method="post">
                                 <input name="_subject" type="hidden" value="Sentrivo Digital website inquiry"/>
                                 <label for="client-name">Your Name</label>
                                 <input id="client-name" autocomplete="name" maxlength="100" name="name" placeholder="Enter your name" required="" type="text"/>
@@ -92,6 +93,8 @@
                                 <textarea id="client-message" maxlength="5000" name="message" placeholder="Tell us about your project..." required="" rows="5"></textarea>
                                 <button class="button button-primary" type="submit">Send Message</button>
                             </form>
+                            <p class="inquiry-status" role="status" tabindex="-1"></p>
+                            <p class="inquiry-fallback" hidden><a href="mailto:Saadsbiochem@gmail.com">Email us directly</a></p>
                         </div>
                     </div>
                 </div>
