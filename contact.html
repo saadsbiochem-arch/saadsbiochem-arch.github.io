@@ -16,7 +16,7 @@
         <link href="https://saadsbiochem-arch.github.io/contact.html" rel="canonical"/>
         <link href="favicon.svg" rel="icon" type="image/svg+xml"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ContactPage", "name": "Contact Sentrivo Digital | Discuss Your Project", "url": "https://saadsbiochem-arch.github.io/contact.html", "description": "Contact Sentrivo Digital to discuss your website, YouTube SEO, AI video or social media marketing project in Pakistan or worldwide.", "publisher": {"@id": "https://saadsbiochem-arch.github.io/#organization"}}</script>
-        <script src="contact.js" defer></script>
+        <script src="contact.js?v=formsend" defer></script>
     </head>
     <body>
         <a class="skip-link" href="#main-content">Skip to content</a>
@@ -74,7 +74,9 @@
                         </div>
                         <div class="contact-form-area" id="inquiry">
                             <h2>Send Us a Message</h2>
-                            <form class="inquiry-form" action="https://formsubmit.co/saadsbiochem@gmail.com" method="post">
+                            <form class="inquiry-form" action="https://formsend.co/functions/handleSubmission" method="post">
+                                <input name="_email" type="hidden" value="Saadsbiochem@gmail.com"/>
+                                <input name="_honeypot" type="text" hidden tabindex="-1" autocomplete="off"/>
                                 <input name="_subject" type="hidden" value="Sentrivo Digital website inquiry"/>
                                 <label for="client-name">Your Name</label>
                                 <input id="client-name" autocomplete="name" maxlength="100" name="name" placeholder="Enter your name" required="" type="text"/>

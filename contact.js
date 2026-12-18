@@ -2,15 +2,12 @@ const inquiryForm = document.querySelector('.inquiry-form');
 const sendButton = inquiryForm.querySelector('button[type="submit"]');
 const feedback = document.querySelector('.inquiry-status');
 const fallback = document.querySelector('.inquiry-fallback');
-const endpoint = new URL(inquiryForm.action);
-endpoint.pathname = '/ajax' + endpoint.pathname;
 
 inquiryForm.addEventListener('submit', async (event) => {
     event.preventDefault();
     if (sendButton.disabled) return;
 
-    const fields = new FormData(inquiryForm);
-    const submittedFields = new URLSearchParams(fields).toString();
+    const submittedFields = new URLSearchParams(new FormData(inquiryForm));
     const request = new AbortController();
     const timeout = window.setTimeout(() => request.abort(), 10000);
 
@@ -20,25 +17,22 @@ inquiryForm.addEventListener('submit', async (event) => {
     fallback.hidden = true;
 
     try {
-        const response = await fetch(endpoint, {
+        const response = await fetch(inquiryForm.action, {
             method: 'POST',
-            headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
-            body: JSON.stringify(Object.fromEntries(fields)),
+            headers: { 'Accept': 'application/json' },
+            body: submittedFields,
             signal: request.signal
         });
         if (!response.ok) throw new Error('Submission service returned an error');
 
         const result = await response.json();
-        if (
-            (result.success !== true && result.success !== 'true') ||
-            /activat|confirm your email/i.test(result.message ?? '')
-        ) {
+        if (result.success !== true || result.is_spam === true) {
             throw new Error('Submission service did not accept the message');
         }
 
         feedback.dataset.state = 'success';
         feedback.textContent = 'Your message has been sent. A member of our team will contact you.';
-        if (new URLSearchParams(new FormData(inquiryForm)).toString() === submittedFields) {
+        if (new URLSearchParams(new FormData(inquiryForm)).toString() === submittedFields.toString()) {
             inquiryForm.reset();
             inquiryForm.hidden = true;
             feedback.focus();

@@ -17,7 +17,7 @@
         <link href="favicon.svg" rel="icon" type="image/svg+xml"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://saadsbiochem-arch.github.io/#organization", "name": "Sentrivo Digital", "url": "https://saadsbiochem-arch.github.io/", "email": "Saadsbiochem@gmail.com"}</script>
         <meta name="google-site-verification" content="ntEaUJnPhxmPTPVcTsTjRpmXt2N60k9-YVpsw7ZnX1A" />
-        <script src="contact.js" defer></script>
+        <script src="contact.js?v=formsend" defer></script>
     </head>
     <body>
         <a class="skip-link" href="#main-content">Skip to content</a>
@@ -182,7 +182,9 @@
                         </div>
                         <div class="contact-form-area" id="inquiry">
                             <h3>Send Us a Message</h3>
-                            <form class="inquiry-form" action="https://formsubmit.co/saadsbiochem@gmail.com" method="post">
+                            <form class="inquiry-form" action="https://formsend.co/functions/handleSubmission" method="post">
+                                <input name="_email" type="hidden" value="Saadsbiochem@gmail.com"/>
+                                <input name="_honeypot" type="text" hidden tabindex="-1" autocomplete="off"/>
                                 <input name="_subject" type="hidden" value="Sentrivo Digital website inquiry"/>
                                 <label for="client-name">Your Name</label>
                                 <input id="client-name" autocomplete="name" maxlength="100" name="name" placeholder="Enter your name" required="" type="text"/>
