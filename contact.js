@@ -7,7 +7,8 @@ inquiryForm.addEventListener('submit', async (event) => {
     event.preventDefault();
     if (sendButton.disabled) return;
 
-    const submittedFields = new URLSearchParams(new FormData(inquiryForm));
+    const fields = new FormData(inquiryForm);
+    const submittedFields = new URLSearchParams(fields).toString();
     const request = new AbortController();
     const timeout = window.setTimeout(() => request.abort(), 10000);
 
@@ -20,19 +21,19 @@ inquiryForm.addEventListener('submit', async (event) => {
         const response = await fetch(inquiryForm.action, {
             method: 'POST',
             headers: { 'Accept': 'application/json' },
-            body: submittedFields,
+            body: fields,
             signal: request.signal
         });
         if (!response.ok) throw new Error('Submission service returned an error');
 
         const result = await response.json();
-        if (result.success !== true || result.is_spam === true) {
+        if (result.ok !== true) {
             throw new Error('Submission service did not accept the message');
         }
 
         feedback.dataset.state = 'success';
         feedback.textContent = 'Your message has been sent. A member of our team will contact you.';
-        if (new URLSearchParams(new FormData(inquiryForm)).toString() === submittedFields.toString()) {
+        if (new URLSearchParams(new FormData(inquiryForm)).toString() === submittedFields) {
             inquiryForm.reset();
             inquiryForm.hidden = true;
             feedback.focus();
