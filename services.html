@@ -19,12 +19,12 @@
                 </span>
 </a>
 <!-- MOBILE MENU BUTTON -->
-<input id="menu-toggle" type="checkbox"/>
-<label aria-label="Toggle navigation" class="menu-icon" for="menu-toggle">
+<input aria-controls="main-navigation" aria-label="Show navigation" id="menu-toggle" type="checkbox"/>
+<label class="menu-icon" for="menu-toggle">
                 ☰
             </label>
 <!-- NAVIGATION -->
-<nav class="main-navigation">
+<nav aria-label="Main" class="main-navigation" id="main-navigation">
 <a class="nav-link" href="./">Home</a>
 <a class="nav-link" href="about.html">About Us</a>
 <a aria-current="page" class="nav-link active" href="services.html">Services</a>
@@ -39,19 +39,19 @@
 <main id="main-content"><section id="services">
 <h1>Our Digital Marketing Services</h1>
 <div class="services">
-<div class="service-card">
+<div class="service-card" id="youtube-seo">
 <h2>YouTube SEO</h2>
 <p>Improve video rankings, titles, descriptions and channel growth.</p>
 </div>
-<div class="service-card">
+<div class="service-card" id="ai-video-production">
 <h2>AI Video Production</h2>
 <p>Create engaging videos using modern AI-powered workflows.</p>
 </div>
-<div class="service-card">
+<div class="service-card" id="website-development">
 <h2>Website Development</h2>
 <p>Build professional and responsive business websites.</p>
 </div>
-<div class="service-card">
+<div class="service-card" id="social-media-marketing">
 <h2>Social Media Marketing</h2>
 <p>Grow your online presence and reach more customers.</p>
 </div>
@@ -78,15 +78,15 @@
 </div>
 <div class="footer-links">
 <h3>Our Services</h3>
-<a href="services.html">SEO Optimization</a>
-<a href="services.html">Web Development</a>
-<a href="services.html">Social Media Marketing</a>
-<a href="services.html">AI Automation</a>
+<a href="services.html#youtube-seo">YouTube SEO</a>
+<a href="services.html#website-development">Website Development</a>
+<a href="services.html#social-media-marketing">Social Media Marketing</a>
+<a href="services.html#ai-video-production">AI Video Production</a>
 </div>
 <div class="footer-contact">
 <h3>Contact Us</h3>
-<p>Email: Saadsbiochem@gmail.com</p>
-<p>Tel:+923329064318</p>
+<p>Email: <a href="mailto:saadssiddiqrazza1991@gmail.com">saadssiddiqrazza1991@gmail.com</a></p>
+<p>Tel: <a href="tel:+923329064318">+92 332 9064318</a></p>
 <p>Website: Sentrivo Digital</p>
 <p>Let's grow together!</p>
 </div>

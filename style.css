@@ -960,15 +960,21 @@
 }@media (max-width: 900px) {
 
     .header-container {
-        .header-container {
-            max-width: 1250px;
-            min-height: 70px;
-            margin: auto;
-            padding: 0 4%;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
+        min-height: 70px;
+        padding: 0 4%;
+    }
+
+    #menu-toggle {
+        display: block;
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        clip-path: inset(50%);
+    }
+
+    #menu-toggle:focus-visible + .menu-icon {
+        outline: 3px solid #1685c5;
+        outline-offset: 3px;
     }
 
     .menu-icon {
@@ -990,7 +996,7 @@
         box-shadow: 0 10px 20px rgba(15,23,42,0.08);
     }
 
-    #menu-toggle:checked ~ .main-navigation.main-navigation {
+    #menu-toggle:checked ~ .main-navigation {
         display: flex;
         align-items: center;
         gap: 23px;
@@ -1015,8 +1021,6 @@
         font-size: 8px;
     }
 }.main-navigation {
-    display: flex;
-    align-items: center;
     gap: 26px;
 }.nav-link {
     color: #263746;
@@ -1319,7 +1323,8 @@
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 2px;
-}.contact-heading h2 {
+}.contact-heading h1,
+.contact-heading h2 {
     color: #102A43;
     font-size: clamp(28px, 4vw, 38px);
     margin: 14px 0;
@@ -1338,7 +1343,9 @@
     color: #FFFFFF;
     padding: 38px;
     border-radius: 12px;
-}.contact-information h3,
+}.contact-information h2,
+.contact-information h3,
+.contact-form-area h2,
 .contact-form-area h3 {
     font-size: 22px;
     margin-bottom: 18px;
@@ -1367,12 +1374,24 @@
     color: #CBD5E1;
     font-size: 13px;
     margin-top: 5px;
+}.contact-information h2 {
+    color: #FFFFFF;
+}.contact-information a,
+.footer-contact a {
+    color: inherit;
+    overflow-wrap: anywhere;
+}.contact-detail > span {
+    flex-shrink: 0;
+}.service-card[id] {
+    scroll-margin-top: 120px;
 }.contact-form-area {
+    min-width: 0;
     background: #FFFFFF;
     padding: 38px;
     border-radius: 12px;
     border: 1px solid #E2E8F0;
-}.contact-form-area h3 {
+}.contact-form-area h2,
+.contact-form-area h3 {
     color: #102A43;
 }.contact-form-area label {
     display: block;

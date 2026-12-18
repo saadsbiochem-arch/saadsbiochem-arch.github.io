@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="style.css" rel="stylesheet"/><title>Sentrivo Digital | AI Marketing, SEO &amp; Web Development</title><meta content="Grow your business with Sentrivo Digital in Pakistan. Explore YouTube SEO, responsive website development, AI video production and social media marketing." name="description"/><meta content="index, follow" name="robots"/><meta content="Sentrivo Digital" name="author"/><meta content="Sentrivo Digital | AI Marketing, SEO &amp; Web Development" property="og:title"/><meta content="Grow your business with Sentrivo Digital in Pakistan. Explore YouTube SEO, responsive website development, AI video production and social media marketing." property="og:description"/><meta content="website" property="og:type"/><meta content="https://saadsbiochem-arch.github.io/" property="og:url"/><meta content="Sentrivo Digital" property="og:site_name"/><link href="https://saadsbiochem-arch.github.io/" rel="canonical"/><link href="favicon.svg" rel="icon" type="image/svg+xml"/><script defer="" src="contact.js"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://saadsbiochem-arch.github.io/#organization", "name": "Sentrivo Digital", "url": "https://saadsbiochem-arch.github.io/", "email": "saadsbiochem@gmail.com"}</script><meta name="google-site-verification" content="ntEaUJnPhxmPTPVcTsTjRpmXt2N60k9-YVpsw7ZnX1A" />
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="style.css" rel="stylesheet"/><title>Sentrivo Digital | AI Marketing, SEO &amp; Web Development</title><meta content="Grow your business with Sentrivo Digital in Pakistan. Explore YouTube SEO, responsive website development, AI video production and social media marketing." name="description"/><meta content="index, follow" name="robots"/><meta content="Sentrivo Digital" name="author"/><meta content="Sentrivo Digital | AI Marketing, SEO &amp; Web Development" property="og:title"/><meta content="Grow your business with Sentrivo Digital in Pakistan. Explore YouTube SEO, responsive website development, AI video production and social media marketing." property="og:description"/><meta content="website" property="og:type"/><meta content="https://saadsbiochem-arch.github.io/" property="og:url"/><meta content="Sentrivo Digital" property="og:site_name"/><link href="https://saadsbiochem-arch.github.io/" rel="canonical"/><link href="favicon.svg" rel="icon" type="image/svg+xml"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://saadsbiochem-arch.github.io/#organization", "name": "Sentrivo Digital", "url": "https://saadsbiochem-arch.github.io/", "email": "saadssiddiqrazza1991@gmail.com"}</script><meta name="google-site-verification" content="ntEaUJnPhxmPTPVcTsTjRpmXt2N60k9-YVpsw7ZnX1A" />
 </head><body><header class="site-header">
 <div class="header-container">
 <!-- BRAND LOGO -->
@@ -12,12 +12,12 @@
             </span>
 </a>
 <!-- MOBILE MENU BUTTON -->
-<input id="menu-toggle" type="checkbox"/>
-<label aria-label="Toggle navigation" class="menu-icon" for="menu-toggle">
+<input aria-controls="main-navigation" aria-label="Show navigation" id="menu-toggle" type="checkbox"/>
+<label class="menu-icon" for="menu-toggle">
             ☰
         </label>
 <!-- NAVIGATION -->
-<nav class="main-navigation">
+<nav aria-label="Main" class="main-navigation" id="main-navigation">
 <a aria-current="page" class="nav-link active" href="./">Home</a>
 <a class="nav-link" href="about.html">About Us</a>
 <a class="nav-link" href="services.html">Services</a>
@@ -181,7 +181,7 @@
 <span>✉</span>
 <div>
 <strong>Email</strong>
-<p>saadsbiochem@gmail.com</p>
+<p><a href="mailto:saadssiddiqrazza1991@gmail.com">saadssiddiqrazza1991@gmail.com</a></p>
 </div>
 </div>
 <div class="contact-detail">
@@ -201,24 +201,25 @@
 </div>
 <div class="contact-form-area">
 <h3>Send Us a Message</h3>
-<p>This opens a Gmail draft for you to review and send. No message is sent automatically.</p><form action="https://mail.google.com/mail/" id="inquiry-form" method="get" rel="noopener" target="_blank">
+<form action="https://formsubmit.co/saadssiddiqrazza1991@gmail.com" method="post">
+<input name="_subject" type="hidden" value="Sentrivo Digital website inquiry"/>
 <label for="client-name">Your Name</label>
-<input disabled="" id="client-name" name="Name" placeholder="Enter your name" required="" type="text"/>
+<input id="client-name" autocomplete="name" maxlength="100" name="name" placeholder="Enter your name" required="" type="text"/>
 <label for="client-email">Email Address</label>
-<input disabled="" id="client-email" name="Email" placeholder="Enter your email" required="" type="email"/>
+<input id="client-email" autocomplete="email" maxlength="254" name="email" placeholder="Enter your email" required="" type="email"/>
 <label for="client-service">Interested Service</label>
-<select disabled="" id="client-service" name="Service" required="">
+<select id="client-service" name="service" required="">
 <option value="">Select a service</option>
-<option>SEO Optimization</option>
+<option>YouTube SEO</option>
 <option>Website Development</option>
 <option>Social Media Marketing</option>
-<option>AI Automation</option>
+<option>AI Video Production</option>
 <option>Other</option>
 </select>
 <label for="client-message">Your Message</label>
-<textarea disabled="" id="client-message" name="Message" placeholder="Tell us about your project..." required="" rows="5"></textarea>
-<button disabled="" type="submit">Open Gmail draft</button>
-</form><noscript><p>JavaScript is required for the draft form. <a href="mailto:saadsbiochem@gmail.com?subject=Digital%20Marketing%20Inquiry">Email us directly</a>.</p></noscript>
+<textarea id="client-message" maxlength="5000" name="message" placeholder="Tell us about your project..." required="" rows="5"></textarea>
+<button type="submit">Send Message</button>
+</form>
 </div>
 </div>
 </section></main><footer class="site-footer">
@@ -241,15 +242,15 @@
 </div>
 <div class="footer-links">
 <h3>Our Services</h3>
-<a href="services.html">SEO Optimization</a>
-<a href="services.html">Web Development</a>
-<a href="services.html">Social Media Marketing</a>
-<a href="services.html">AI Automation</a>
+<a href="services.html#youtube-seo">YouTube SEO</a>
+<a href="services.html#website-development">Website Development</a>
+<a href="services.html#social-media-marketing">Social Media Marketing</a>
+<a href="services.html#ai-video-production">AI Video Production</a>
 </div>
 <div class="footer-contact">
 <h3>Contact Us</h3>
-<p>Email: Saadsbiochem@gmail.com</p>
-<p>Tel:+923329064318</p>
+<p>Email: <a href="mailto:saadssiddiqrazza1991@gmail.com">saadssiddiqrazza1991@gmail.com</a></p>
+<p>Tel: <a href="tel:+923329064318">+92 332 9064318</a></p>
 <p>Website: Sentrivo Digital</p>
 <p>Let's grow together!</p>
 </div>
